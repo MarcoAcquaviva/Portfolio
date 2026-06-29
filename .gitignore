@@ -1,0 +1,42 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+/Config/DefaultEditorPerProjectUserSettings.ini
+
+# Plugins (compiled)
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# JetBrains Rider
+.idea/
+*.sln.DotSettings.user
+.rider/
+
+# Visual Studio
+.vs/
+*.user
+*.userprefs
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
